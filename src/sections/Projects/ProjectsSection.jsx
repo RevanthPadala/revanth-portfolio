@@ -28,7 +28,7 @@ const FLAGSHIP_PROJECTS = [
     eyebrow: 'PROJECT 01 · AI AGENT PIPELINE',
     title: 'Agentic Issue Automation',
     stack: 'Python · FastAPI · LangGraph · Pinecone · Redis · PostgreSQL',
-    githubUrl: 'https://github.com/RevanthPadala7976/Agentic_AI_IssueAutomation',
+    githubUrl: 'https://github.com/RevanthPadala/Agentic_AI_IssueAutomation',
     lead: "Open-source maintainers spend most of their triage time on work that isn't judgment: spotting duplicates, guessing which files an issue touches, and writing the same clarifying reply for the fifth time. On busy repositories like LangChain this piles up faster than volunteers can handle it, and real bugs get buried under repeat reports.",
     metrics: [
       { value: '92%', label: 'duplicate recall' },
@@ -63,7 +63,7 @@ const FLAGSHIP_PROJECTS = [
     eyebrow: 'PROJECT 02 · DISTRIBUTED EVENT STREAM',
     title: 'Resilient Distributed Payment Gateway',
     stack: 'Java · Spring Boot · Kafka · PostgreSQL · Redis · Kubernetes',
-    githubUrl: 'https://github.com/RevanthPadala7976/payment-gateway',
+    githubUrl: 'https://github.com/RevanthPadala/payment-gateway',
     lead: 'Payment systems fail in specific ways: the same charge submitted twice, a message lost between services, a downstream processor that degrades instead of going down cleanly. I built this to handle all three rather than the happy path.',
     metrics: [
       { value: '3500+', label: 'TPS' },
@@ -212,7 +212,7 @@ export default function ProjectsSection() {
 
             {/* Card 2 */}
             <a 
-              href="https://github.com/RevanthPadala7976/Text-to-Image-Generation" 
+              href="https://github.com/RevanthPadala/Text-to-Image-Generation" 
               target="_blank" 
               rel="noopener noreferrer"
               className="projects-card"
@@ -236,7 +236,7 @@ export default function ProjectsSection() {
 
             {/* Card 3 */}
             <a 
-              href="https://github.com/RevanthPadala7976/Stock_Price_Analyzer" 
+              href="https://github.com/RevanthPadala/Stock_Price_Analyzer" 
               target="_blank" 
               rel="noopener noreferrer"
               className="projects-card md:col-span-2 xl:col-span-1"

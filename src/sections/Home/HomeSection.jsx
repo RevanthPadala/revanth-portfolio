@@ -6,16 +6,16 @@ import './HomeSection.css';
 
 const RECENT_WORK = [
   {
-    id: 'saayam',
-    company: 'Saayam For All',
-    platform: 'AI intake and retrieval gateway',
-    description: 'PII stripping and structured LLM triage at 97.2% urgent-case recall, over a hybrid retrieval service with isolation enforced in Postgres rather than application code.'
+    id: 'jpmorgan',
+    company: 'JPMorgan Chase',
+    platform: 'Wealth management AI platform',
+    description: 'LangGraph agents with human approval before writes, cutting advisor handling time 35%, over a Kafka pipeline carrying 350K events a day.'
   },
   {
-    id: 'cecil',
-    company: 'Cecil Labs',
-    platform: 'Athlete-brand matching platform',
-    description: 'Two-sided ranking over a three-stage retrieval pipeline, with p95 cut from 820ms to 340ms at 200 RPS.'
+    id: 'intuit',
+    company: 'Intuit',
+    platform: 'TurboTax Live expert matching',
+    description: 'A three-stage pgvector matching pipeline, with p95 cut from 780ms to 350ms at 150 RPS for peak season.'
   },
   {
     id: 'cognizant',
@@ -74,7 +74,7 @@ export default function HomeSection() {
                     Revanth Padala
                   </div>
                   <p className="home-role">
-                    SOFTWARE ENGINEER, BACKEND AND AI SYSTEMS
+                    SOFTWARE ENGINEER, BACKEND AND APPLIED AI
                   </p>
                 </div>
               </div>
@@ -86,7 +86,7 @@ export default function HomeSection() {
 
               {/* Stack line */}
               <p className="home-stack-line">
-                Java · Spring Boot · Python · FastAPI · Kafka · AWS · Azure
+                Java · Spring Boot · Python · FastAPI · Kafka · AWS · LangGraph
               </p>
             </motion.div>
 
@@ -112,7 +112,7 @@ export default function HomeSection() {
                 </a>
 
                 <a
-                  href="https://github.com/RevanthPadala7976"
+                  href="https://github.com/RevanthPadala"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="GitHub"
@@ -125,7 +125,7 @@ export default function HomeSection() {
                 </a>
 
                 <a
-                  href="mailto:padala.r@northeastern.edu"
+                  href="mailto:revanthpadala98@gmail.com"
                   aria-label="Email"
                   className="home-social-pill"
                 >
@@ -158,11 +158,11 @@ export default function HomeSection() {
             className="home-right-col"
           >
             <p className="home-currently">
-              Currently building a PII-safe intake pipeline and a permission-aware retrieval service for a community relief platform.
+              Currently building LangGraph agents and entitlement-aware retrieval for wealth-management advisors at JPMorgan Chase.
             </p>
 
             <p className="home-intro">
-              Three years building production software. Java and Spring Boot microservices at enterprise scale, then Python and Flask at an early-stage startup where I owned a platform end to end: schema design, APIs, infrastructure, deployment. Lately the work has been AI infrastructure: retrieval, agent orchestration, and enforcing data boundaries where they actually hold.
+              Four years building production software. Java and Spring Boot microservices at enterprise scale, then a Python matching engine for TurboTax Live at Intuit. Now it's Kafka pipelines and AI agents on regulated financial data: retrieval, agent orchestration, and enforcing data boundaries where they actually hold.
             </p>
 
             <div className="w-full">

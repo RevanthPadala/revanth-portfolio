@@ -4,45 +4,45 @@ import './ExperienceSection.css';
 
 const EXPERIENCES = [
   {
-    id: "saayam",
-    dates: "Mar 2026 - Present",
-    start: [2026, 2], // Mar = 2 (0-indexed month)
+    id: "jpmorgan",
+    dates: "Mar 2025 - Present",
+    start: [2025, 2],
     end: 'Present',
-    title: "Software Engineer, AI Systems",
-    company: "Saayam For All",
-    location: "Boston, MA",
-    logo: null,
-    metricValue: "97.2%",
-    metricLabel: "urgent-case recall",
-    summary: "A community relief platform coordinating emergency food, medical, and housing assistance. Requests were bottlenecked on manual triage, and beneficiary data was reaching systems that had no business seeing it.",
+    title: "Software Engineer, AI Platform (Contract)",
+    company: "JPMorgan Chase & Co.",
+    location: "Massachusetts, USA",
+    logo: "/images/JPMorganChaseLogo.png",
+    metricValue: "35%",
+    metricLabel: "faster advisor request handling",
+    summary: "A wealth management platform where 120 advisors service client accounts on regulated financial data. AI had to speed up servicing without seeing data it shouldn't or writing anything unapproved.",
     bullets: [
-      "Built an intake gateway that strips PII with Microsoft Presidio and custom rules before requests reach downstream systems, then runs structured LLM triage with deterministic fallback routing, reaching 97.2% recall on urgent cases.",
-      "Exposed state assistance policies and historical case precedents through a hybrid retrieval service on PostgreSQL and pgvector, pairing HNSW dense search with full-text search and iterative index scans, served over a Model Context Protocol server.",
-      "Enforced beneficiary data isolation with row-level security at the database layer instead of application filters, with a React console that switches roles live to demonstrate ACL enforcement.",
-      "Deployed on AWS EC2 with Terraform and Docker Compose."
+      "Built Java 17 and Spring Boot 3 microservices that carry servicing requests through Kafka (Amazon MSK), with idempotent consumers, backoff retries and DLQ replay across 350K events a day, cutting manual ops escalations by 30%.",
+      "Engineered LangGraph agents with read-only Java servicing APIs exposed as MCP tools and checkpointed human approval before writes, cutting handling time 35% with zero authorization failures across 400+ security tests.",
+      "Implemented hybrid RAG over 40K documents in OpenSearch with BM25, reranking and entitlement filters, behind CI gates for groundedness and tool-call accuracy that caught 12 regressions before production.",
+      "Enforced advisor-level access with PostgreSQL Row-Level Security and Redis-cached entitlements (p95 210ms to 55ms), and masked PII via NER before Azure OpenAI saw any of the 8K documents ingested daily."
     ],
-    tags: ["Python", "PostgreSQL", "pgvector", "Presidio", "MCP", "Terraform", "Docker", "AWS EC2", "React", "TypeScript"]
+    tags: ["Java 17", "Spring Boot 3", "Kafka (MSK)", "PostgreSQL", "Redis", "FastAPI", "LangGraph", "MCP", "OpenSearch", "Azure OpenAI", "Langfuse", "EKS", "Terraform", "Jenkins"]
   },
   {
-    id: "cecil",
-    dates: "Jan 2025 - Aug 2025",
-    start: [2025, 0],
-    end: [2025, 7],
-    title: "Backend Engineer, ML Platform",
-    company: "Cecil Labs",
-    location: "Cambridge, MA",
-    logo: "/images/cecil-logo.png",
-    metricValue: "820ms → 340ms",
-    metricLabel: "p95 at 200 RPS",
-    summary: "A two-sided marketplace matching athletes with brands, where a ranking is only useful if both sides want the match.",
+    id: "intuit",
+    dates: "Sep 2024 - Feb 2025",
+    start: [2024, 8],
+    end: [2025, 1],
+    title: "Software Engineer Co-op",
+    company: "Intuit",
+    location: "Remote, USA",
+    logo: "/images/IntuitLogo.png",
+    metricValue: "780ms → 350ms",
+    metricLabel: "p95 at 150 RPS",
+    summary: "TurboTax Live connects customers with tax experts. A good match has to account for tax complexity, state licensing and expert availability, and it has to stay fast during peak tax season.",
     bullets: [
-      "Architected the two-sided matching service in Flask on Azure App Service and integrated it with the React frontend, scoring athlete and brand pairs in both directions and combining them with a harmonic mean to reduce one-sided affinity bias.",
-      "Designed a three-stage retrieval pipeline on Cosmos DB using attribute filters, DiskANN vector search, and weighted re-ranking, reaching 0.87 Recall@10 against exact kNN over 25k synthetic profiles and cutting retrieval time from 580ms to 240ms.",
-      "Traced 60% of p95 latency to repeated embedding reads using per-stage timing in Application Insights, then moved those reads to Redis with background queues, cutting p95 from 820ms to 340ms at 200 RPS and Cosmos DB RU/s by 45%.",
-      "Secured 28 Flask endpoints with JWT authentication, refresh-token rotation, and role-based access control, verified by 60+ pytest integration tests.",
-      "Wrote GitHub Actions pipelines that block deploys failing API contract tests or dropping Recall@10 below 0.82, releasing with zero downtime via App Service staging slot swaps."
+      "Developed a Python and FastAPI matching engine that ranks customer-expert matches on tax complexity, state licensing and availability.",
+      "Optimized a three-stage matching pipeline using Aurora PostgreSQL, pgvector and asynchronous scoring, cutting retrieval latency from 520ms to 230ms across 12K expert profiles.",
+      "Implemented pgvector similarity search to find qualified experts for each customer's requirements, ranking by semantic similarity to produce personalized expert shortlists.",
+      "Added DynamoDB DAX caching and Amazon SQS background workers for peak season, cutting end-to-end p95 matching latency from 780ms to 350ms at 150 RPS.",
+      "Automated Pact contract testing and regression validation with Argo CD canary deployments, cutting deployment time from 35 to 12 minutes with zero rollbacks."
     ],
-    tags: ["Python", "Flask", "React", "Azure App Service", "Cosmos DB", "DiskANN", "Redis", "Application Insights", "GitHub Actions", "pytest"]
+    tags: ["Python", "FastAPI", "Aurora PostgreSQL", "pgvector", "DynamoDB DAX", "Amazon SQS", "Pact", "Argo CD"]
   },
   {
     id: "cognizant",
@@ -57,12 +57,12 @@ const EXPERIENCES = [
     metricLabel: "monthly transactions",
     summary: "An enterprise timekeeping platform serving 10,000+ users globally, where a bad release had a payroll consequence.",
     bullets: [
-      "Engineered RESTful microservices with Spring Boot, Spring Data JPA, and Hibernate, sustaining 99.95% uptime at 2.5M+ monthly transactions.",
-      "Implemented stateless role-based access control with Spring Security and JWT, removing server-side session bottlenecks and cutting authorization latency by 40%. ",
-      "Automated containerized deployments with Docker and Jenkins to AWS, cutting deployment turnaround from four hours to fifteen minutes.",
-      "Built unit and integration test suites with JUnit and Mockito, taking service-layer coverage to 88%."
+      "Engineered RESTful microservices with Spring Boot, Spring Data JPA and Hibernate, and fixed month-end reporting slowdowns with composite indexes and native SQL, sustaining 99.95% uptime at 2.5M+ monthly transactions.",
+      "Replaced server-side sessions with stateless JWT and Spring Security RBAC so instances could scale horizontally, making authorization checks 40% faster.",
+      "Automated Docker builds and Jenkins pipelines to AWS, cutting deployment turnaround from four hours to fifteen minutes.",
+      "Built JUnit and Mockito test suites that took service-layer coverage to 88% and cut defects escaping to QA by 35%."
     ],
-    tags: ["Java", "Spring Boot", "Spring Data JPA", "Hibernate", "Spring Security", "Docker", "Jenkins", "AWS", "JUnit", "Mockito"]
+    tags: ["Java", "Spring Boot", "Spring Data JPA", "Hibernate", "Spring Security", "JWT", "Docker", "Jenkins", "AWS", "JUnit", "Mockito"]
   }
 ];
 

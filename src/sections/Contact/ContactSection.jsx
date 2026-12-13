@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Copy, Check } from 'lucide-react';
 import './ContactSection.css';
 
-const RECIPIENT_EMAIL = 'padala.r@northeastern.edu';
+const RECIPIENT_EMAIL = 'revanthpadala98@gmail.com';
 
 export default function ContactSection() {
   const [copied, setCopied] = useState(false);
@@ -139,7 +139,7 @@ export default function ContactSection() {
           {/* 4. Two Secondary Links (14px, --ink-muted, middot-separated, underlined on hover) */}
           <div className="contact-secondary-links">
             <a
-              href="https://github.com/RevanthPadala7976"
+              href="https://github.com/RevanthPadala"
               target="_blank"
               rel="noopener noreferrer"
               className="contact-secondary-link"
@@ -256,7 +256,7 @@ export default function ContactSection() {
         <hr className="contact-footer-rule" />
 
         <footer className="contact-footer">
-          &copy; 2026 Revanth Padala &middot; Last updated October 2026
+          &copy; 2026 Revanth Padala &middot; Last updated December 2026
         </footer>
       </div>
     </section>
